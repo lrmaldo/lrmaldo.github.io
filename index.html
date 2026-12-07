@@ -3,620 +3,440 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Leonardo Maldonado - Developer</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="/styles.css" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <title>Leonardo Maldonado | Desarrollador Full Stack para ISPs</title>
+    <meta name="description" content="Desarrollador Full Stack especializado en sistemas para ISPs: Laravel, React Native, MikroTik, OLT Huawei/VSOL, GPON y automatización con IA. +6 años de experiencia.">
+    <meta name="author" content="Leonardo Maldonado">
+    <meta name="theme-color" content="#07090c">
+    <script>document.documentElement.classList.add('js')</script>
+    <link rel="canonical" href="https://lrmaldo.github.io/">
+
+    <!-- Open Graph / redes sociales -->
+    <meta property="og:type" content="profile">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:url" content="https://lrmaldo.github.io/">
+    <meta property="og:title" content="Leonardo Maldonado | Desarrollador Full Stack para ISPs">
+    <meta property="og:description" content="Laravel, React Native, MikroTik, GPON y automatización con IA. ERP para ISP con +5,000 clientes en producción.">
+    <meta property="og:image" content="https://lrmaldo.github.io/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Leonardo Maldonado | Desarrollador Full Stack para ISPs">
+    <meta name="twitter:description" content="Laravel, React Native, MikroTik, GPON y automatización con IA.">
+    <meta name="twitter:image" content="https://lrmaldo.github.io/assets/img/og-image.jpg">
+
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Figtree:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="assets/css/site.css" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Leonardo Maldonado",
+        "jobTitle": "Desarrollador Full Stack especializado en sistemas para ISPs",
+        "url": "https://lrmaldo.github.io/",
+        "image": "https://lrmaldo.github.io/assets/img/leo-conferencia.webp",
+        "sameAs": ["https://github.com/lrmaldo", "https://www.linkedin.com/in/lrmaldo/"],
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "Instituto Tecnológico Superior de Valladolid"},
+        "worksFor": {"@type": "Organization", "name": "Sattlink", "url": "https://sattlink.com"},
+        "knowsAbout": ["Laravel", "PHP", "React Native", "Node.js", "MikroTik", "GPON", "OLT Huawei", "RADIUS", "CFDI 4.0", "Inteligencia Artificial"]
+    }
+    </script>
 </head>
-<body class="bg-slate-50">
-    <!-- Sidebar Navigation -->
-    <nav class="fixed top-0 left-0 h-screen w-64 bg-white shadow-lg transform -translate-x-full lg:translate-x-0 transition-transform duration-300 z-50" id="sidebar">
-        <div class="flex flex-col h-full">
-            <div class="p-6">
-                <img src="img/leo.jpeg" alt="Leonardo Maldonado" class="w-32 h-32 rounded-full mx-auto ring-2 ring-blue-500 p-1">
-                <h1 class="text-xl font-bold text-center mt-4">Leonardo Maldonado</h1>
-                <p class="text-gray-600 text-sm text-center">Desarrollador Full Stack especializado en sistemas para ISPs</p>
-            </div>
-            <ul class="flex-1 py-4">
-                <li class="hover:bg-slate-50">
-                    <a href="#home" class="block px-6 py-3 text-gray-600 hover:text-blue-600">Inicio</a>
-                </li>
-                <li class="hover:bg-slate-50">
-                    <a href="#about" class="block px-6 py-3 text-gray-600 hover:text-blue-600">Sobre mí</a>
-                </li>
-                <li class="hover:bg-slate-50">
-                    <a href="#experience" class="block px-6 py-3 text-gray-600 hover:text-blue-600">Experiencia</a>
-                </li>
-                <li class="hover:bg-slate-50">
-                    <a href="#skills" class="block px-6 py-3 text-gray-600 hover:text-blue-600">Habilidades</a>
-                </li>
-                <li class="hover:bg-slate-50">
-                    <a href="#portfolio" class="block px-6 py-3 text-gray-600 hover:text-blue-600">Portafolio</a>
-                </li>
-                <li class="hover:bg-slate-50">
-                    <a href="#education" class="block px-6 py-3 text-gray-600 hover:text-blue-600">Educación</a>
-                </li>
-                <li class="hover:bg-slate-50">
-                    <a href="cv-imprimible.html" class="block px-6 py-3 text-gray-600 hover:text-blue-600"><i class="fas fa-file-pdf mr-2"></i>Descargar CV</a>
-                </li>
-                <li class="hover:bg-slate-50">
-                    <a href="privacidad.html" class="block px-6 py-3 text-gray-600 hover:text-blue-600">Políticas de Privacidad</a>
-                </li>
-            </ul>
-            <div class="p-6 border-t">
-                <div class="flex justify-center space-x-4">
-                    <a href="https://github.com/lrmaldo" class="text-gray-400 hover:text-gray-900">
-                        <i class="fab fa-github text-xl"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/lrmaldo/" class="text-gray-400 hover:text-blue-600">
-                        <i class="fab fa-linkedin text-xl"></i>
-                    </a>
-                    <a href="mailto:lrmaldo@gmail.com" class="text-gray-400 hover:text-red-600">
-                        <i class="fas fa-envelope text-xl"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </nav>
+<body>
+    <a class="skip" href="#main">Saltar al contenido</a>
+    <div class="grain" aria-hidden="true"></div>
 
-    <!-- Mobile menu button -->
-    <button class="fixed lg:hidden top-4 right-4 z-50 bg-white p-2 rounded-lg shadow-lg" id="menu-toggle">
-        <i class="fas fa-bars text-gray-600"></i>
-    </button>
+    <!-- ============ HEADER ============ -->
+    <header class="topbar" id="topbar">
+        <a href="#home" class="brand" aria-label="Inicio">
+            <span class="brand__mark">LM</span>
+            <span class="brand__status"><span class="led led--on"></span>link up</span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Principal">
+            <a href="#about">Sobre mí</a>
+            <a href="#experience">Experiencia</a>
+            <a href="#skills">Stack</a>
+            <a href="#portfolio">Proyectos</a>
+            <a href="#education">Educación</a>
+            <a href="#contact">Contacto</a>
+            <a href="cv-imprimible.html" class="btn btn--ghost btn--sm"><i class="fas fa-file-arrow-down"></i> CV</a>
+        </nav>
+        <button class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span>
+        </button>
+    </header>
 
-    <!-- Main Content -->
-    <main class="lg:ml-64 min-h-screen">
-        <!-- Hero Section -->
-        <section id="home" class="h-screen flex items-center justify-center bg-gradient-to-br from-blue-500 to-purple-600 text-white px-4">
-            <div class="max-w-3xl text-center">
-                <style>
-                    @keyframes softFade {
-                        0% { opacity: 0.8; }
-                        50% { opacity: 1; }
-                        100% { opacity: 0.8; }
-                    }
-                    .soft-fade { animation: softFade 3s ease-in-out infinite; }
-                </style>
-                <h1 class="text-5xl md:text-7xl font-bold mb-6 soft-fade">Hola, soy Leonardo</h1>
-                <p class="text-xl md:text-2xl text-blue-100 mb-3">Desarrollador Full Stack especializado en sistemas para ISPs</p>
-                <p class="text-base md:text-lg text-blue-200 mb-8">Laravel · React Native · MikroTik · GPON · Automatización con IA</p>
-                <div class="flex flex-col md:flex-row gap-4 justify-center">
-                    <a href="#portfolio" class="bg-white text-blue-600 px-8 py-3 rounded-full hover:bg-opacity-90 transition">
-                        Ver Portafolio
-                    </a>
-                    <a href="cv-imprimible.html" class="border-2 border-white px-8 py-3 rounded-full hover:bg-white hover:text-blue-600 transition">
-                        <i class="fas fa-file-pdf mr-2"></i>Descargar CV
-                    </a>
-                    <a href="/tarjetaPresentacion.html" class="border-2 border-white px-8 py-3 rounded-full hover:bg-white hover:text-blue-600 transition">
-                        Contactar
-                    </a>
-                </div>
-            </div>
-        </section>
+    <main id="main">
+        <!-- ============ HERO ============ -->
+        <section class="hero" id="home">
+            <canvas class="hero__net" id="net" aria-hidden="true"></canvas>
+            <div class="hero__vignette" aria-hidden="true"></div>
 
-        <!-- About Section -->
-        <section id="about" class="py-20 px-4 bg-white">
-            <div class="max-w-4xl mx-auto">
-            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-down">Sobre mí</h2>
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6" data-aos="fade-right" data-aos-delay="200">
-                <p class="text-gray-600 leading-relaxed text-lg">
-                    Ingeniero en Sistemas Computacionales especializado en el desarrollo de soluciones Full Stack y administración de infraestructuras críticas para ISPs. Combino experiencia avanzada en PHP Laravel y React Native con sólidos conocimientos en administración de servidores Linux y redes de telecomunicaciones (MikroTik, GPON, VLANs).
+            <div class="hero__inner">
+                <p class="overline load" style="--d:0">
+                    <span class="led led--on"></span> OLT-01 · PON 0/1/0 · señal estable
                 </p>
-                <p class="text-gray-600 leading-relaxed text-lg">
-                    Mi enfoque se centra en la automatización de procesos, integraciones complejas (APIs de pagos, facturación CFDI 4.0, Telegram Bots) y sistemas de monitoreo en tiempo real, garantizando escalabilidad y alta disponibilidad.
+                <h1 class="hero__name" aria-label="Leonardo Maldonado">
+                    <span class="split" data-split>Leonardo</span>
+                    <span class="split split--outline" data-split>Maldonado</span>
+                </h1>
+                <p class="hero__role load" style="--d:6">
+                    Desarrollador Full Stack especializado en <em>sistemas para ISPs</em>.
+                    Construyo el software que cobra, corta, reconecta y monitorea redes de fibra.
                 </p>
-                <p class="text-gray-600 leading-relaxed text-lg">
-                    Integro agentes de IA (Claude Code, MCP) y LLMs locales con Ollama en mi flujo de desarrollo y en la automatización de procesos de negocio.
-                </p>
-                <div class="flex gap-4 text-lg">
-                    <div class="flex items-center gap-2">
-                    <i class="fas fa-code text-blue-600"></i>
-                    <span>Full Stack</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                    <i class="fas fa-network-wired text-blue-600"></i>
-                    <span>Redes ISP</span>
-                    </div>
-                    <div class="flex items-center gap-2">
-                    <i class="fas fa-server text-blue-600"></i>
-                    <span>SysAdmin</span>
-                    </div>
-                </div>
-                </div>
-                <div class="relative">
-                <div class="absolute -inset-4 bg-blue-100 rounded-lg transform rotate-3"></div>
-                <img src="img/leo.jpeg" alt="Leonardo Maldonado" class="relative rounded-lg shadow-lg">
-                <div class="absolute bottom-4 left-4 bg-white p-4 rounded-lg shadow-lg">
-                    <p class="font-semibold text-lg">+6 años de experiencia</p>
-                    <p class="text-base text-gray-600">Full Stack | SysAdmin | Telecom</p>
-                </div>
+                <div class="hero__cta load" style="--d:8">
+                    <a href="#portfolio" class="btn btn--signal" data-magnetic>Ver proyectos <i class="fas fa-arrow-right"></i></a>
+                    <a href="cv-imprimible.html" class="btn btn--ghost" data-magnetic><i class="fas fa-file-arrow-down"></i> Descargar CV</a>
                 </div>
             </div>
-            </div>
+
+            <aside class="term load" style="--d:10" aria-label="Resumen">
+                <div class="term__bar"><i></i><i></i><i></i><span>MA5800 › ssh leo@noc</span></div>
+                <pre class="term__body" id="term" aria-hidden="true"></pre>
+                <dl class="sr-only">
+                    <dt>Clientes en producción</dt><dd>+5,000</dd>
+                    <dt>Experiencia</dt><dd>+6 años</dd>
+                </dl>
+            </aside>
+
+            <a href="#about" class="scroll-cue" aria-label="Bajar">
+                <span>scroll</span><i></i>
+            </a>
         </section>
 
-        <!-- Experience Cards -->
-        <section id="experience" class="py-20 px-4">
-            <h2 class="text-3xl font-bold text-center mb-12">Experiencia Profesional</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
-                <!-- Sattlink -->
-                <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-6 border-l-4 border-blue-500 flex flex-col">
-                    <div class="flex justify-between items-start mb-4">
-                        <div class="text-blue-600">
-                            <i class="fas fa-server text-3xl"></i>
-                        </div>
-                        <span class="text-xs font-bold text-blue-600 bg-blue-100 px-3 py-1 rounded-full">Tiempo completo</span>
-                    </div>
-                    <h3 class="text-xl font-bold mb-1">Líder de Desarrollo & SysAdmin</h3>
-                    <p class="text-gray-600 font-semibold mb-4">Sattlink ISP</p>
-                    <div class="text-gray-600 text-sm space-y-3 mb-4 flex-grow">
-                        <p class="flex items-start"><i class="fas fa-check-circle text-blue-500 mt-1 mr-2"></i><span>Desarrollo del ERP de la empresa: gestiona +5,000 clientes con facturación masiva y cortes/reconexiones automáticos vía MikroTik RouterOS API.</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-blue-500 mt-1 mr-2"></i><span>App móvil Sattlink (React Native) para saldo, consumo de datos y recargas con pagos Openpay; backend API en Laravel.</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-blue-500 mt-1 mr-2"></i><span>Administración de OLT Huawei MA5800 y VSOL (GPON): perfiles de línea y servicio, VLANs, PPPoE y aprovisionamiento de ONTs.</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-blue-500 mt-1 mr-2"></i><span>Servidores Linux (Ubuntu, Nginx, Supervisor), Unbound DNS, Speedtest Server de Ookla y monitoreo de torres y enlaces con alertas automáticas.</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-blue-500 mt-1 mr-2"></i><span>Automatización de reportes de mantenimiento de proveedores a Google Sheets con Apps Script e IA (-90% de tiempo de registro manual).</span></p>
-                    </div>
-                    <span class="text-sm text-gray-400">2020 - Presente</span>
+        <!-- ============ STATS + TICKER ============ -->
+        <section class="stats" aria-label="Cifras">
+            <div class="stats__grid">
+                <div class="stat" data-reveal>
+                    <span class="stat__num"><span data-count="6">0</span>+</span>
+                    <span class="stat__label">años construyendo software en producción</span>
                 </div>
-
-                <!-- Freelance -->
-                <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-6 border-l-4 border-purple-500 flex flex-col">
-                    <div class="flex justify-between items-start mb-4">
-                        <div class="text-purple-600">
-                            <i class="fas fa-laptop-code text-3xl"></i>
-                        </div>
-                        <span class="text-xs font-bold text-purple-600 bg-purple-100 px-3 py-1 rounded-full">Freelance</span>
-                    </div>
-                    <h3 class="text-xl font-bold mb-1">Desarrollador Full Stack & Consultor</h3>
-                    <p class="text-gray-600 font-semibold mb-4">Clientes independientes</p>
-                    <div class="text-gray-600 text-sm space-y-3 mb-4 flex-grow">
-                        <p class="flex items-start"><i class="fas fa-check-circle text-purple-500 mt-1 mr-2"></i><span><strong>Grúas Frontera:</strong> ERP logístico con geolocalización de unidades, inventario de corralón, siniestros, caja chica, facturación CFDI 4.0 y notificaciones por Telegram.</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-purple-500 mt-1 mr-2"></i><span><strong>Diner:</strong> sistema de préstamos con amortizaciones, cálculo de morosidad y reportes de cobranza (en producción).</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-purple-500 mt-1 mr-2"></i><span><strong>i-Free Hotspot:</strong> portal cautivo con sesiones RADIUS, analíticas de conexión y campañas publicitarias (Node.js).</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-purple-500 mt-1 mr-2"></i><span><strong>Ixxi Tecnología:</strong> generador de landing pages con CMS configurable (Livewire + Tailwind).</span></p>
-                    </div>
-                    <span class="text-sm text-gray-400">2022 - Presente</span>
+                <div class="stat" data-reveal style="--i:1">
+                    <span class="stat__num"><span data-count="5000" data-format>0</span>+</span>
+                    <span class="stat__label">clientes gestionados por el ERP de Sattlink</span>
                 </div>
-
-                <!-- Docente -->
-                <div class="bg-white rounded-xl shadow-md hover:shadow-xl transition p-6 border-l-4 border-green-500 flex flex-col">
-                    <div class="flex justify-between items-start mb-4">
-                        <div class="text-green-600">
-                            <i class="fas fa-chalkboard-teacher text-3xl"></i>
-                        </div>
-                        <span class="text-xs font-bold text-green-600 bg-green-100 px-3 py-1 rounded-full">Docencia</span>
-                    </div>
-                    <h3 class="text-xl font-bold mb-1">Docente de Informática</h3>
-                    <p class="text-gray-600 font-semibold mb-4">Escuela Secundaria Francisco de Montejo</p>
-                    <div class="text-gray-600 text-sm space-y-3 mb-4 flex-grow">
-                        <p class="flex items-start"><i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i><span>Clases de informática, introducción a la programación y electrónica básica en los tres grados de secundaria.</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i><span>Diseño de un plan de estudios para la enseñanza de programación.</span></p>
-                        <p class="flex items-start"><i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i><span>Implementación de Google Classroom como plataforma de apoyo.</span></p>
-                    </div>
-                    <span class="text-sm text-gray-400">Ene 2018 - Feb 2020</span>
+                <div class="stat" data-reveal style="--i:2">
+                    <span class="stat__num">−<span data-count="90">0</span>%</span>
+                    <span class="stat__label">tiempo de registro manual con Apps Script + IA</span>
+                </div>
+            </div>
+            <div class="ticker" aria-hidden="true">
+                <div class="ticker__track">
+                    <span>Laravel</span><span>Livewire</span><span>React Native</span><span>MikroTik RouterOS</span><span>OLT Huawei MA5800</span><span>VSOL</span><span>GPON</span><span>RADIUS</span><span>Node.js</span><span>CFDI 4.0</span><span>Openpay</span><span>Claude Code</span><span>MCP</span><span>Ollama</span>
+                    <span>Laravel</span><span>Livewire</span><span>React Native</span><span>MikroTik RouterOS</span><span>OLT Huawei MA5800</span><span>VSOL</span><span>GPON</span><span>RADIUS</span><span>Node.js</span><span>CFDI 4.0</span><span>Openpay</span><span>Claude Code</span><span>MCP</span><span>Ollama</span>
                 </div>
             </div>
         </section>
 
-        <!-- Skills Grid -->
-        <section id="skills" class="py-20 px-4 bg-white">
-            <h2 class="text-3xl font-bold text-center mb-12">Habilidades Técnicas</h2>
-
-            <div class="max-w-5xl mx-auto space-y-12">
-                <!-- Backend y Desarrollo -->
-                <div class="skill-category">
-                    <h3 class="text-xl font-semibold mb-6 text-blue-700 border-b border-gray-200 pb-2">Desarrollo</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-laravel text-4xl text-red-500 mb-2"></i>
-                            <span class="block text-sm">Laravel</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-php text-4xl text-purple-600 mb-2"></i>
-                            <span class="block text-sm">PHP / APIs REST</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-bolt text-4xl text-yellow-500 mb-2"></i>
-                            <span class="block text-sm">Livewire / Alpine</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-react text-4xl text-blue-400 mb-2"></i>
-                            <span class="block text-sm">React Native</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-node-js text-4xl text-green-600 mb-2"></i>
-                            <span class="block text-sm">Node.js</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-python text-4xl text-blue-600 mb-2"></i>
-                            <span class="block text-sm">Python</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Infraestructura y Redes -->
-                <div class="skill-category">
-                    <h3 class="text-xl font-semibold mb-6 text-red-700 border-b border-gray-200 pb-2">Infraestructura y Redes ISP</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-linux text-4xl text-gray-800 mb-2"></i>
-                            <span class="block text-sm">Ubuntu / Nginx</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-network-wired text-4xl text-blue-600 mb-2"></i>
-                            <span class="block text-sm">MikroTik RouterOS API</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-server text-4xl text-green-600 mb-2"></i>
-                            <span class="block text-sm">OLT Huawei MA5800 / VSOL</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-project-diagram text-4xl text-indigo-600 mb-2"></i>
-                            <span class="block text-sm">GPON / VLANs / PPPoE</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-wifi text-4xl text-orange-500 mb-2"></i>
-                            <span class="block text-sm">RADIUS / Hotspot</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-globe text-4xl text-teal-600 mb-2"></i>
-                            <span class="block text-sm">Unbound DNS / Ookla</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Datos e Integraciones -->
-                <div class="skill-category">
-                    <h3 class="text-xl font-semibold mb-6 text-green-700 border-b border-gray-200 pb-2">Datos e Integraciones</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-database text-4xl text-gray-600 mb-2"></i>
-                            <span class="block text-sm">MySQL / PostgreSQL</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-credit-card text-4xl text-orange-500 mb-2"></i>
-                            <span class="block text-sm">Openpay API</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-file-invoice text-4xl text-green-600 mb-2"></i>
-                            <span class="block text-sm">Facturación CFDI 4.0</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-map-marked-alt text-4xl text-red-500 mb-2"></i>
-                            <span class="block text-sm">Google Maps API</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-telegram text-4xl text-blue-400 mb-2"></i>
-                            <span class="block text-sm">Telegram Bots</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-google text-4xl text-yellow-500 mb-2"></i>
-                            <span class="block text-sm">Google Apps Script</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- IA y Automatización -->
-                <div class="skill-category">
-                    <h3 class="text-xl font-semibold mb-6 text-purple-700 border-b border-gray-200 pb-2">IA y Automatización</h3>
-                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-robot text-4xl text-purple-600 mb-2"></i>
-                            <span class="block text-sm">Agentes IA (Claude Code)</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-plug text-4xl text-indigo-500 mb-2"></i>
-                            <span class="block text-sm">MCP</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-brain text-4xl text-pink-500 mb-2"></i>
-                            <span class="block text-sm">Ollama / LLMs locales</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fas fa-tasks text-4xl text-blue-500 mb-2"></i>
-                            <span class="block text-sm">Queues / Supervisor</span>
-                        </div>
-                        <div class="skill-card bg-white p-4 rounded-lg shadow-md hover:shadow-lg transition text-center">
-                            <i class="fab fa-git-alt text-4xl text-orange-600 mb-2"></i>
-                            <span class="block text-sm">Git / GitHub</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Portfolio Gallery -->
-        <section id="portfolio" class="py-20 px-4 bg-gray-100">
-            <h2 class="text-3xl font-bold text-center mb-12" data-aos="fade-down">Portafolio de Proyectos</h2>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto items-stretch">
-                
-                <!-- Sattlink ERP -->
-                <div class="group h-full flex flex-col bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
-                    <div class="relative h-56 overflow-hidden bg-gray-200 cursor-pointer" onclick="openGallery('sattlink')">
-                        <img src="img/portafolio/Sattlink%20ERP.png" alt="Sattlink ERP" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Sattlink ERP & ISP Manager</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex-grow">
-                            Sistema de misión crítica para ISPs. Gestiona +5,000 clientes, facturación masiva y cortes automáticos en routers MikroTik.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-medium">Laravel</span>
-                            <span class="px-3 py-1 bg-red-100 text-red-600 rounded-full text-xs font-medium">MikroTik API</span>
-                            <span class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-xs font-medium">Prod. Activa</span>
-                        </div>
-                        <a href="https://sattlink.com" target="_blank" class="mt-auto inline-flex items-center text-blue-600 font-semibold hover:text-blue-800 transition-colors">
-                            Ver proyecto <i class="fas fa-arrow-right ml-2"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Diner System -->
-                <div class="group h-full flex flex-col bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="150">
-                    <div class="relative h-56 overflow-hidden bg-gray-200 cursor-pointer" onclick="openGallery('diner')">
-                        <img src="img/portafolio/diner%20sistema%20de%20prestamos.png" alt="Diner - Sistema Financiero" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
-                         <div class="absolute top-2 right-2 bg-green-500 text-white text-xs px-2 py-1 rounded-full shadow-md z-10">En Producción</div>
-                        <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Diner - Sistema Financiero</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex-grow">
-                            Motor de cálculo financiero para préstamos y créditos. Automatiza amortizaciones complejas, cálculo de morosidad y reportes de cobranza.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-red-100 text-red-600 rounded-full text-xs font-medium">Laravel</span>
-                            <span class="px-3 py-1 bg-yellow-100 text-yellow-600 rounded-full text-xs font-medium">Livewire</span>
-                            <span class="px-3 py-1 bg-green-100 text-green-600 rounded-full text-xs font-medium">Fintech</span>
-                        </div>
-                        <a href="https://dinercontigo.com" target="_blank" class="mt-auto inline-flex items-center text-blue-600 font-semibold hover:text-blue-800 transition-colors">
-                            Ver proyecto <i class="fas fa-arrow-right ml-2"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Sattlink Movil -->
-                <div class="group h-full flex flex-col bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
-                    <div class="relative h-56 overflow-hidden bg-gray-50 border-b border-gray-100 cursor-pointer" onclick="openGallery('app')">
-                        <img src="img/portafolio/capturas%20app%20movil/WhatsApp%20Image%202026-02-02%20at%2010.11.57%20AM.jpeg" alt="Sattlink Móvil" class="w-full h-full object-contain p-2 transform group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors"></div>
-                        <div class="absolute bottom-2 right-2 bg-gray-800/80 text-white text-xs px-2 py-1 rounded-full backdrop-blur-sm"><i class="fas fa-images mr-1"></i> Ver Galería</div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Sattlink Móvil</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex-grow">
-                             App nativa para consulta de saldo, consumo de datos, recargas y visualización de paquetes disponibles. Integración con pasarelas de pago.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-medium">React Native</span>
-                            <span class="px-3 py-1 bg-indigo-100 text-indigo-600 rounded-full text-xs font-medium">Openpay</span>
-                            <span class="px-3 py-1 bg-gray-100 text-gray-600 rounded-full text-xs font-medium">API</span>
-                        </div>
-                         <button onclick="openGallery('app')" class="mt-auto inline-flex items-center text-purple-600 font-semibold hover:text-purple-800 transition-colors text-left w-full">
-                            Ver capturas <i class="fas fa-expand ml-2"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- i-Free Hotspot -->
-                <div class="group h-full flex flex-col bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
-                    <div class="relative h-56 overflow-hidden bg-gray-200 cursor-pointer" onclick="openGallery('ifree')">
-                        <img src="img/portafolio/ifree%20hotspot/i%20free%20dashboard.png" alt="i-Free Dashboard" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">i-Free Hotspot</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex-grow">
-                            Portal cautivo inteligente y dashboard administrativo. Gestiona sesiones Radius, analíticas de conexión y campañas publicitarias.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-yellow-100 text-yellow-600 rounded-full text-xs font-medium">Node.js</span>
-                            <span class="px-3 py-1 bg-green-100 text-green-600 rounded-full text-xs font-medium">Radius</span>
-                            <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-medium">Analytics</span>
-                        </div>
-                        <a href="https://i-free.com.mx" target="_blank" class="mt-auto inline-flex items-center text-blue-600 font-semibold hover:text-blue-800 transition-colors">
-                            Ver proyecto <i class="fas fa-arrow-right ml-2"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Grúas Frontera -->
-                <div class="group h-full flex flex-col bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="400">
-                    <div class="relative h-56 overflow-hidden bg-gray-200 cursor-pointer" onclick="openGallery('gruas')">
-                        <img src="img/portafolio/gruas%20frontera.png" alt="Grúas Frontera Mapa" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Grúas Frontera SaaS</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex-grow">
-                            ERP Logístico para servicios de remolque. Incluye geolocalización de unidades, inventario de corralón y facturación 4.0.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-red-100 text-red-600 rounded-full text-xs font-medium">Laravel</span>
-                            <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-medium">Maps API</span>
-                            <span class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-xs font-medium">SaaS</span>
-                        </div>
-                        <a href="https://gruasfrontera.com" target="_blank" class="mt-auto inline-flex items-center text-blue-600 font-semibold hover:text-blue-800 transition-colors">
-                            Ver proyecto <i class="fas fa-arrow-right ml-2"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Ixxi Tecnología -->
-                <div class="group h-full flex flex-col bg-white rounded-xl shadow-lg overflow-hidden transform transition-all duration-300 hover:-translate-y-2" data-aos="fade-up" data-aos-delay="500">
-                    <div class="relative h-56 overflow-hidden bg-gray-200 cursor-pointer" onclick="openGallery('ixxi')">
-                        <img src="img/portafolio/ixxi%20tecnlogia.png" alt="Ixxi Dashboard" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
-                        <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors"></div>
-                    </div>
-                    <div class="p-6 flex flex-col flex-grow">
-                        <h3 class="text-xl font-bold mb-3 text-gray-800">Ixxi Tecnología</h3>
-                        <p class="text-gray-600 text-sm mb-4 flex-grow">
-                            Plataforma de generación de Landing Pages con Dashboard CMS configurable. Permite a clientes administrar contenido dinámico.
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-xs font-medium">CMS</span>
-                            <span class="px-3 py-1 bg-pink-100 text-pink-600 rounded-full text-xs font-medium">Livewire</span>
-                            <span class="px-3 py-1 bg-blue-100 text-blue-600 rounded-full text-xs font-medium">Tailwind</span>
-                        </div>
-                         <a href="https://ixxitecnologia.com/" target="_blank" class="mt-auto inline-flex items-center text-blue-600 font-semibold hover:text-blue-800 transition-colors">
-                            Ver proyecto <i class="fas fa-arrow-right ml-2"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education -->
-        <section id="education" class="py-20 px-4 bg-white">
-            <h2 class="text-3xl font-bold text-center mb-12">Educación y Certificaciones</h2>
-            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
-                <div class="bg-slate-50 rounded-xl shadow-md p-6 border-l-4 border-blue-500">
-                    <i class="fas fa-graduation-cap text-3xl text-blue-600 mb-3"></i>
-                    <h3 class="text-xl font-bold mb-1">Ingeniería en Sistemas Computacionales</h3>
-                    <a href="https://itsva.edu.mx" target="_blank" class="text-gray-600 font-semibold hover:text-blue-600">Instituto Tecnológico Superior de Valladolid</a>
-                    <p class="text-sm text-gray-400 mt-2">2012 - 2017</p>
-                </div>
-                <div class="bg-slate-50 rounded-xl shadow-md p-6 border-l-4 border-purple-500">
-                    <i class="fas fa-certificate text-3xl text-purple-600 mb-3"></i>
-                    <h3 class="text-xl font-bold mb-3">Certificaciones</h3>
-                    <ul class="text-gray-600 text-sm space-y-2">
-                        <li class="flex justify-between gap-4"><span>React Native: apps iOS y Android (Udemy)</span><span class="text-gray-400 whitespace-nowrap">2020</span></li>
-                        <li class="flex justify-between gap-4"><span>Google Fullstack Developer (Platzi)</span><span class="text-gray-400 whitespace-nowrap">2017</span></li>
-                        <li class="flex justify-between gap-4"><span>M101J: MongoDB for Java Developers (MongoDB University)</span><span class="text-gray-400 whitespace-nowrap">2015</span></li>
+        <!-- ============ ABOUT ============ -->
+        <section class="section about" id="about">
+            <header class="section__head" data-reveal>
+                <span class="section__idx">01</span>
+                <h2>Sobre mí</h2>
+            </header>
+            <div class="about__grid">
+                <figure class="about__photo" data-reveal="wipe">
+                    <img src="assets/img/leo-conferencia.webp" width="1000" height="1333" loading="lazy"
+                         alt="Leonardo Maldonado dando una conferencia sobre inteligencia artificial en el Instituto Tecnológico">
+                    <span class="corner corner--tl"></span><span class="corner corner--br"></span>
+                    <figcaption><span class="led led--on"></span> Conferencia · IA y el futuro del trabajo</figcaption>
+                </figure>
+                <div class="about__text">
+                    <p class="lead" data-reveal>
+                        Ingeniero en Sistemas Computacionales. Vivo en el punto donde el <strong>código</strong> se encuentra con la <strong>red</strong>.
+                    </p>
+                    <p data-reveal style="--i:1">
+                        Desarrollo soluciones Full Stack y administro infraestructura crítica para ISPs. Combino PHP/Laravel y React Native
+                        con administración de servidores Linux y redes de telecomunicaciones: MikroTik, OLT Huawei/VSOL, GPON y VLANs.
+                    </p>
+                    <p data-reveal style="--i:2">
+                        Me enfoco en automatizar procesos e integrar sistemas: pagos con Openpay, facturación CFDI 4.0, bots de Telegram
+                        y monitoreo en tiempo real. Uso agentes de IA (Claude Code, MCP) y LLMs locales con Ollama en mi flujo de desarrollo
+                        y en la automatización de procesos de negocio.
+                    </p>
+                    <ul class="pills" data-reveal style="--i:3">
+                        <li><i class="fas fa-code"></i> Full Stack</li>
+                        <li><i class="fas fa-network-wired"></i> Redes ISP</li>
+                        <li><i class="fas fa-server"></i> SysAdmin</li>
+                        <li><i class="fas fa-robot"></i> IA aplicada</li>
                     </ul>
                 </div>
             </div>
         </section>
+
+        <!-- ============ EXPERIENCE ============ -->
+        <section class="section experience" id="experience">
+            <header class="section__head" data-reveal>
+                <span class="section__idx">02</span>
+                <h2>Experiencia</h2>
+            </header>
+
+            <div class="timeline" id="timeline">
+                <div class="timeline__fiber" aria-hidden="true"><div class="timeline__lit"></div></div>
+                <span class="timeline__pulse" aria-hidden="true"></span>
+
+                <article class="job" data-reveal>
+                    <span class="job__node"></span>
+                    <div class="job__meta">
+                        <span class="job__when">2020 — Presente</span>
+                        <span class="tag tag--signal">Tiempo completo</span>
+                    </div>
+                    <h3>Líder de Desarrollo & SysAdmin</h3>
+                    <p class="job__org">Sattlink ISP</p>
+                    <ul>
+                        <li>Desarrollo del ERP de la empresa: gestiona <strong>+5,000 clientes</strong> con facturación masiva y cortes/reconexiones automáticos vía MikroTik RouterOS API.</li>
+                        <li>App móvil Sattlink (React Native) para saldo, consumo de datos y recargas con pagos Openpay; backend API en Laravel.</li>
+                        <li>Administración de OLT Huawei MA5800 y VSOL (GPON): perfiles de línea y servicio, VLANs, PPPoE y aprovisionamiento de ONTs.</li>
+                        <li>Servidores Linux (Ubuntu, Nginx, Supervisor), Unbound DNS, Speedtest Server de Ookla y monitoreo de torres y enlaces con alertas automáticas.</li>
+                        <li>Automatización de reportes de mantenimiento de proveedores a Google Sheets con Apps Script e IA (<strong>−90%</strong> de tiempo de registro manual).</li>
+                    </ul>
+                </article>
+
+                <article class="job" data-reveal>
+                    <span class="job__node"></span>
+                    <div class="job__meta">
+                        <span class="job__when">2022 — Presente</span>
+                        <span class="tag tag--link">Freelance</span>
+                    </div>
+                    <h3>Desarrollador Full Stack & Consultor</h3>
+                    <p class="job__org">Clientes independientes</p>
+                    <ul>
+                        <li><strong>Grúas Frontera:</strong> ERP logístico con geolocalización de unidades, inventario de corralón, siniestros, caja chica, facturación CFDI 4.0 y notificaciones por Telegram.</li>
+                        <li><strong>Diner:</strong> sistema de préstamos con amortizaciones, cálculo de morosidad y reportes de cobranza (en producción).</li>
+                        <li><strong>i-Free Hotspot:</strong> portal cautivo con sesiones RADIUS, analíticas de conexión y campañas publicitarias (Node.js).</li>
+                        <li><strong>Ixxi Tecnología:</strong> generador de landing pages con CMS configurable (Livewire + Tailwind).</li>
+                    </ul>
+                </article>
+
+                <article class="job" data-reveal>
+                    <span class="job__node"></span>
+                    <div class="job__meta">
+                        <span class="job__when">Ene 2018 — Feb 2020</span>
+                        <span class="tag">Docencia</span>
+                    </div>
+                    <h3>Docente de Informática</h3>
+                    <p class="job__org">Escuela Secundaria Francisco de Montejo</p>
+                    <ul>
+                        <li>Clases de informática, introducción a la programación y electrónica básica en los tres grados de secundaria.</li>
+                        <li>Diseño de un plan de estudios para la enseñanza de programación.</li>
+                        <li>Implementación de Google Classroom como plataforma de apoyo.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS / PATCH PANEL ============ -->
+        <section class="section skills" id="skills">
+            <header class="section__head" data-reveal>
+                <span class="section__idx">03</span>
+                <h2>Stack</h2>
+                <p class="section__note">Cada puerto, un enlace activo.</p>
+            </header>
+
+            <div class="rack" id="rack">
+                <div class="unit" data-reveal>
+                    <div class="unit__label"><span>U1</span>Desarrollo</div>
+                    <ul class="ports">
+                        <li class="port"><i class="fab fa-laravel"></i><span>Laravel</span></li>
+                        <li class="port"><i class="fab fa-php"></i><span>PHP · APIs REST</span></li>
+                        <li class="port"><i class="fas fa-bolt"></i><span>Livewire · Alpine</span></li>
+                        <li class="port"><i class="fab fa-react"></i><span>React Native</span></li>
+                        <li class="port"><i class="fab fa-node-js"></i><span>Node.js</span></li>
+                        <li class="port"><i class="fab fa-python"></i><span>Python</span></li>
+                    </ul>
+                </div>
+                <div class="unit" data-reveal>
+                    <div class="unit__label"><span>U2</span>Infraestructura y redes ISP</div>
+                    <ul class="ports">
+                        <li class="port"><i class="fab fa-linux"></i><span>Ubuntu · Nginx</span></li>
+                        <li class="port"><i class="fas fa-network-wired"></i><span>MikroTik RouterOS API</span></li>
+                        <li class="port"><i class="fas fa-server"></i><span>OLT Huawei MA5800 · VSOL</span></li>
+                        <li class="port"><i class="fas fa-diagram-project"></i><span>GPON · VLANs · PPPoE</span></li>
+                        <li class="port"><i class="fas fa-wifi"></i><span>RADIUS · Hotspot</span></li>
+                        <li class="port"><i class="fas fa-globe"></i><span>Unbound DNS · Ookla</span></li>
+                    </ul>
+                </div>
+                <div class="unit" data-reveal>
+                    <div class="unit__label"><span>U3</span>Datos e integraciones</div>
+                    <ul class="ports">
+                        <li class="port"><i class="fas fa-database"></i><span>MySQL · PostgreSQL</span></li>
+                        <li class="port"><i class="fas fa-credit-card"></i><span>Openpay API</span></li>
+                        <li class="port"><i class="fas fa-file-invoice"></i><span>Facturación CFDI 4.0</span></li>
+                        <li class="port"><i class="fas fa-map-location-dot"></i><span>Google Maps API</span></li>
+                        <li class="port"><i class="fab fa-telegram"></i><span>Telegram Bots</span></li>
+                        <li class="port"><i class="fab fa-google"></i><span>Google Apps Script</span></li>
+                    </ul>
+                </div>
+                <div class="unit" data-reveal>
+                    <div class="unit__label"><span>U4</span>IA y automatización</div>
+                    <ul class="ports">
+                        <li class="port"><i class="fas fa-robot"></i><span>Agentes IA · Claude Code</span></li>
+                        <li class="port"><i class="fas fa-plug"></i><span>MCP</span></li>
+                        <li class="port"><i class="fas fa-brain"></i><span>Ollama · LLMs locales</span></li>
+                        <li class="port"><i class="fas fa-list-check"></i><span>Queues · Supervisor</span></li>
+                        <li class="port"><i class="fab fa-git-alt"></i><span>Git · GitHub</span></li>
+                        <li class="port port--empty" aria-hidden="true"><i class="fas fa-plus"></i><span>próximo enlace</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PORTFOLIO ============ -->
+        <section class="section portfolio" id="portfolio">
+            <header class="section__head" data-reveal>
+                <span class="section__idx">04</span>
+                <h2>Proyectos</h2>
+                <p class="section__note">Sistemas reales, en producción.</p>
+            </header>
+
+            <div class="projects">
+                <article class="project project--wide" data-reveal data-tilt>
+                    <button class="project__media" data-gallery="sattlink" aria-label="Ver capturas de Sattlink ERP">
+                        <img src="assets/img/sattlink-erp.webp" width="1600" height="950" loading="lazy" alt="Panel del ERP de Sattlink">
+                        <span class="project__scan"></span>
+                        <span class="badge"><span class="led led--on"></span> Producción</span>
+                    </button>
+                    <div class="project__body">
+                        <span class="project__idx">01</span>
+                        <h3>Sattlink ERP & ISP Manager</h3>
+                        <p>Sistema de misión crítica para un ISP. Gestiona +5,000 clientes, facturación masiva y cortes automáticos en routers MikroTik.</p>
+                        <ul class="tags"><li>Laravel</li><li>MikroTik API</li><li>MySQL</li></ul>
+                        <a href="https://sattlink.com" target="_blank" rel="noopener" class="link">sattlink.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project project--tall" data-reveal data-tilt style="--i:1">
+                    <button class="project__media project__media--phone" data-gallery="app" aria-label="Ver capturas de Sattlink Móvil">
+                        <img src="assets/img/app-movil-1.webp" width="720" height="1600" loading="lazy" alt="Captura de la app Sattlink Móvil">
+                        <span class="project__scan"></span>
+                        <span class="badge"><i class="fas fa-images"></i> 2 capturas</span>
+                    </button>
+                    <div class="project__body">
+                        <span class="project__idx">02</span>
+                        <h3>Sattlink Móvil</h3>
+                        <p>App para consulta de saldo, consumo de datos, recargas y paquetes, con pasarela de pagos.</p>
+                        <ul class="tags"><li>React Native</li><li>Openpay</li><li>API Laravel</li></ul>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt>
+                    <button class="project__media" data-gallery="diner" aria-label="Ver captura de Diner">
+                        <img src="assets/img/diner.webp" width="1600" height="950" loading="lazy" alt="Sistema de préstamos Diner">
+                        <span class="project__scan"></span>
+                        <span class="badge"><span class="led led--on"></span> Producción</span>
+                    </button>
+                    <div class="project__body">
+                        <span class="project__idx">03</span>
+                        <h3>Diner · Sistema financiero</h3>
+                        <p>Motor de cálculo para préstamos: amortizaciones, morosidad y reportes de cobranza.</p>
+                        <ul class="tags"><li>Laravel</li><li>Livewire</li><li>Fintech</li></ul>
+                        <a href="https://dinercontigo.com" target="_blank" rel="noopener" class="link">dinercontigo.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt style="--i:1">
+                    <button class="project__media" data-gallery="ifree" aria-label="Ver capturas de i-Free Hotspot">
+                        <img src="assets/img/ifree-dashboard.webp" width="1600" height="950" loading="lazy" alt="Dashboard de i-Free Hotspot">
+                        <span class="project__scan"></span>
+                        <span class="badge"><i class="fas fa-images"></i> 3 capturas</span>
+                    </button>
+                    <div class="project__body">
+                        <span class="project__idx">04</span>
+                        <h3>i-Free Hotspot</h3>
+                        <p>Portal cautivo y dashboard: sesiones RADIUS, analíticas de conexión y campañas publicitarias.</p>
+                        <ul class="tags"><li>Node.js</li><li>RADIUS</li><li>Analytics</li></ul>
+                        <a href="https://i-free.com.mx" target="_blank" rel="noopener" class="link">i-free.com.mx <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt style="--i:2">
+                    <button class="project__media" data-gallery="gruas" aria-label="Ver captura de Grúas Frontera">
+                        <img src="assets/img/gruas-frontera.webp" width="1600" height="950" loading="lazy" alt="Mapa de unidades en Grúas Frontera">
+                        <span class="project__scan"></span>
+                    </button>
+                    <div class="project__body">
+                        <span class="project__idx">05</span>
+                        <h3>Grúas Frontera SaaS</h3>
+                        <p>ERP logístico para remolque: geolocalización de unidades, inventario de corralón y facturación CFDI 4.0.</p>
+                        <ul class="tags"><li>Laravel</li><li>Maps API</li><li>CFDI 4.0</li></ul>
+                        <a href="https://gruasfrontera.com" target="_blank" rel="noopener" class="link">gruasfrontera.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project project--wide" data-reveal data-tilt>
+                    <button class="project__media" data-gallery="ixxi" aria-label="Ver captura de Ixxi Tecnología">
+                        <img src="assets/img/ixxi.webp" width="1600" height="950" loading="lazy" alt="CMS de Ixxi Tecnología">
+                        <span class="project__scan"></span>
+                    </button>
+                    <div class="project__body">
+                        <span class="project__idx">06</span>
+                        <h3>Ixxi Tecnología</h3>
+                        <p>Plataforma de landing pages con dashboard CMS configurable para que cada cliente administre su contenido.</p>
+                        <ul class="tags"><li>Livewire</li><li>Tailwind</li><li>CMS</li></ul>
+                        <a href="https://ixxitecnologia.com/" target="_blank" rel="noopener" class="link">ixxitecnologia.com <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ EDUCATION ============ -->
+        <section class="section education" id="education">
+            <header class="section__head" data-reveal>
+                <span class="section__idx">05</span>
+                <h2>Educación</h2>
+            </header>
+            <div class="edu">
+                <div class="edu__main" data-reveal>
+                    <span class="edu__years">2012 — 2017</span>
+                    <h3>Ingeniería en Sistemas Computacionales</h3>
+                    <a href="https://itsva.edu.mx" target="_blank" rel="noopener">Instituto Tecnológico Superior de Valladolid</a>
+                </div>
+                <ol class="certs" data-reveal style="--i:1">
+                    <li><span>2020</span><div>React Native: apps iOS y Android <em>Udemy</em></div></li>
+                    <li><span>2017</span><div>Google Fullstack Developer <em>Platzi</em></div></li>
+                    <li><span>2015</span><div>M101J: MongoDB for Java Developers <em>MongoDB University</em></div></li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section class="contact" id="contact">
+            <p class="overline" data-reveal><span class="led led--on"></span> puerto abierto</p>
+            <h2 class="contact__title" data-reveal>¿Conectamos?</h2>
+            <span class="contact__fiber" aria-hidden="true"><i></i></span>
+            <p class="contact__text" data-reveal>Sistemas para ISPs, automatización o un proyecto Laravel. Escríbeme.</p>
+            <a href="mailto:lrmaldo@gmail.com" class="contact__mail" data-reveal data-magnetic>lrmaldo@gmail.com</a>
+            <ul class="contact__links" data-reveal>
+                <li><a href="https://github.com/lrmaldo" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/lrmaldo/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
+                <li><a href="tarjetaPresentacion.html"><i class="fas fa-id-card"></i> Tarjeta</a></li>
+                <li><a href="cv-imprimible.html"><i class="fas fa-file-arrow-down"></i> CV</a></li>
+            </ul>
+        </section>
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-8 lg:ml-64">
-        <div class="max-w-7xl mx-auto px-4">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <p class="font-semibold text-lg">Leonardo Maldonado</p>
-                    <p class="text-sm text-gray-400">Desarrollador Full Stack & SysAdmin</p>
-                </div>
-                <div class="flex flex-wrap gap-6 justify-center">
-                    <a href="privacidad.html" class="text-gray-300 hover:text-white text-sm">Políticas de Privacidad</a>
-                    <a href="mailto:lrmaldo@gmail.com" class="text-gray-300 hover:text-white text-sm">lrmaldo@gmail.com</a>
-                </div>
-            </div>
-            <div class="text-center mt-8 text-sm text-gray-500">
-                &copy; 2026 Leonardo Maldonado. Todos los derechos reservados.
-            </div>
-        </div>
+    <footer class="footer">
+        <span>© 2026 Leonardo Maldonado</span>
+        <a href="privacidad.html">Políticas de privacidad</a>
     </footer>
 
-    <script>
-        // Mobile menu toggle
-        document.getElementById('menu-toggle').addEventListener('click', () => {
-            document.getElementById('sidebar').classList.toggle('-translate-x-full');
-        });
-
-        // Initialize AOS
-        AOS.init();
-    </script>
-    <!-- Image Modal -->
-    <div id="imageModal" class="fixed inset-0 z-50 hidden bg-black/95 backdrop-blur-sm flex items-center justify-center p-4">
-        <button onclick="closeModal()" class="absolute top-4 right-4 text-white hover:text-gray-300 z-50 bg-black/20 rounded-full p-2 transition-colors">
-            <i class="fas fa-times text-2xl"></i>
-        </button>
-        
-        <button onclick="prevImage()" class="modal-nav hidden absolute left-4 top-1/2 -translate-y-1/2 text-white hover:text-gray-300 p-3 z-50 bg-black/50 rounded-full hover:bg-black/70 transition-all">
-            <i class="fas fa-chevron-left text-2xl"></i>
-        </button>
-        
-        <div class="relative max-w-6xl max-h-[90vh] w-full flex items-center justify-center">
-            <img id="modalImage" src="" alt="Project Preview" class="max-w-full max-h-[85vh] object-contain rounded-lg shadow-2xl">
-        </div>
-
-        <button onclick="nextImage()" class="modal-nav hidden absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-gray-300 p-3 z-50 bg-black/50 rounded-full hover:bg-black/70 transition-all">
-            <i class="fas fa-chevron-right text-2xl"></i>
-        </button>
+    <!-- ============ GALLERY MODAL ============ -->
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Galería de capturas" hidden>
+        <button class="modal__close" data-close aria-label="Cerrar"><i class="fas fa-xmark"></i></button>
+        <button class="modal__nav modal__nav--prev" data-prev aria-label="Anterior"><i class="fas fa-chevron-left"></i></button>
+        <figure class="modal__frame">
+            <img id="modal-img" src="" alt="">
+            <figcaption id="modal-count"></figcaption>
+        </figure>
+        <button class="modal__nav modal__nav--next" data-next aria-label="Siguiente"><i class="fas fa-chevron-right"></i></button>
     </div>
 
-    <script>
-        // Gallery Data
-        const galleries = {
-            'sattlink': ['img/portafolio/Sattlink%20ERP.png'],
-            'diner': ['img/portafolio/diner%20sistema%20de%20prestamos.png'],
-            'app': [
-                'img/portafolio/capturas%20app%20movil/WhatsApp%20Image%202026-02-02%20at%2010.11.57%20AM.jpeg',
-                'img/portafolio/capturas%20app%20movil/WhatsApp%20Image%202026-02-02%20at%2010.11.57%20AM%20(1).jpeg'
-            ],
-            'ifree': ['img/portafolio/ifree%20hotspot/i%20free%20dashboard.png'],
-            'gruas': ['img/portafolio/gruas%20frontera.png'],
-            'ixxi': ['img/portafolio/ixxi%20tecnlogia.png']
-        };
-        let currentGallery = [];
-        let currentIndex = 0;
-
-        function openGallery(id) {
-            if(!galleries[id]) return;
-            currentGallery = galleries[id];
-            currentIndex = 0;
-            updateModalImage();
-            const modal = document.getElementById('imageModal');
-            modal.classList.remove('hidden');
-            // Animation
-            modal.querySelector('div.relative').classList.add('scale-95', 'opacity-0');
-            setTimeout(() => {
-                modal.querySelector('div.relative').classList.remove('scale-95', 'opacity-0');
-                modal.querySelector('div.relative').classList.add('scale-100', 'opacity-100');
-            }, 10);
-            
-            document.body.style.overflow = 'hidden'; 
-        }
-
-        function closeModal() {
-            document.getElementById('imageModal').classList.add('hidden');
-            document.body.style.overflow = 'auto';
-        }
-
-        function nextImage() {
-            if(currentGallery.length <= 1) return;
-            currentIndex = (currentIndex + 1) % currentGallery.length;
-            updateModalImage();
-        }
-
-        function prevImage() {
-            if(currentGallery.length <= 1) return;
-            currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
-            updateModalImage();
-        }
-
-        function updateModalImage() {
-            const img = document.getElementById('modalImage');
-            img.src = currentGallery[currentIndex];
-            
-            // Hide/Show navigation if single image
-            const navButtons = document.querySelectorAll('.modal-nav');
-            navButtons.forEach(btn => {
-                if(currentGallery.length > 1) {
-                    btn.classList.remove('hidden');
-                } else {
-                    btn.classList.add('hidden');
-                }
-            });
-        }
-
-        // Close on escape
-        document.addEventListener('keydown', function(event) {
-            if (event.key === "Escape") {
-                closeModal();
-            }
-        });
-
-        // Close on click outside
-        document.getElementById('imageModal').addEventListener('click', function(e) {
-            if (e.target === this) {
-                closeModal();
-            }
-        });
-    </script>
+    <script src="assets/js/site.js" defer></script>
 </body>
 </html>
