@@ -247,6 +247,12 @@ p { margin: 0; }
 .about__photo { position: relative; margin: 0; }
 .about__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% 60%; border-radius: 4px; filter: grayscale(.35) contrast(1.05); transition: filter .8s; }
 .about__photo:hover img { filter: none; }
+/* Las fotos alternan con un fundido; la segunda se apila encima de la primera */
+.about__photo img + img { position: absolute; inset: 0; height: 100%; object-position: 50% 40%; }
+.about__photo img:not(.is-active) { opacity: 0; }
+.about__photo img, .js .about__photo img { transition: filter .8s, opacity 1.2s var(--ease-io), clip-path 1.4s var(--ease-io); }
+.about__cap { transition: opacity .4s; }
+.about__cap.is-swap { opacity: 0; }
 .about__photo::after {
     content: ""; position: absolute; inset: 0; border-radius: 4px; pointer-events: none;
     background: linear-gradient(to top, rgba(7, 9, 12, .85), transparent 40%), linear-gradient(135deg, var(--signal-soft), transparent 50%);

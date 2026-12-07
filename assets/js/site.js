@@ -153,6 +153,27 @@
         }, { threshold: .25 }).observe(rack);
     }
 
+    /* ---------- Sobre mí: las fotos alternan mientras la sección está a la vista ---------- */
+    const photo = $('.about__photo');
+    const shots = photo ? $$('img', photo) : [];
+    if (shots.length > 1 && !reduced) {
+        const cap = $('.about__cap', photo);
+        let idx = 0, timer = null;
+        const swap = () => {
+            if (document.hidden) return;
+            shots[idx].classList.remove('is-active');
+            idx = (idx + 1) % shots.length;
+            shots[idx].classList.add('is-active');
+            cap.classList.add('is-swap');
+            setTimeout(() => { cap.textContent = shots[idx].dataset.caption; cap.classList.remove('is-swap'); }, 400);
+        };
+        new IntersectionObserver(entries => {
+            const visible = entries[0].isIntersecting;
+            if (visible && !timer) timer = setInterval(swap, 5500);
+            if (!visible && timer) { clearInterval(timer); timer = null; }
+        }, { threshold: .3 }).observe(photo);
+    }
+
     /* ---------- Tilt + foco en proyectos, botones magnéticos ---------- */
     if (finePointer && !reduced) {
         $$('[data-tilt]').forEach(card => {
