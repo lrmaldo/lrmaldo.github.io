@@ -193,7 +193,9 @@
                         <li>Desarrollo del ERP de la empresa: gestiona <strong>+5,000 clientes</strong> con facturación masiva y cortes/reconexiones automáticos vía MikroTik RouterOS API.</li>
                         <li>App móvil Sattlink (React Native) para saldo, consumo de datos y recargas con pagos Openpay; backend API en Laravel.</li>
                         <li>Administración de OLT Huawei MA5800 y VSOL (GPON): perfiles de línea y servicio, VLANs, PPPoE y aprovisionamiento de ONTs.</li>
-                        <li>Servidores Linux (Ubuntu, Nginx, Supervisor), Unbound DNS, Speedtest Server de Ookla y monitoreo de torres y enlaces con alertas automáticas.</li>
+                        <li><strong>Sattlink Manager:</strong> plataforma NOC que monitorea MikroTik, OLTs, APs y Speedtest en tiempo real (SNMP, ping, RouterOS API y WebSockets con Reverb) con alertas y portal para clientes mini-WISP.</li>
+                        <li><strong>MikroTik Backup Manager:</strong> respaldos automáticos multivendor por SSH/SFTP sobre túneles L2TP/WireGuard.</li>
+                        <li>Servidores Linux (Ubuntu, Nginx, Supervisor), Unbound DNS y Speedtest Server de Ookla.</li>
                         <li>Automatización de reportes de mantenimiento de proveedores a Google Sheets con Apps Script e IA (<strong>−90%</strong> de tiempo de registro manual).</li>
                     </ul>
                 </article>
@@ -326,13 +328,106 @@
                 </article>
 
                 <article class="project" data-reveal data-tilt>
+                    <div class="project__media viz viz--noc" aria-hidden="true">
+                        <div class="noc__head"><span><span class="led led--on"></span> noc · tiempo real</span><span>snmp · ping · api</span></div>
+                        <div class="noc__grid">
+                            <span class="noc__node">OLT-01</span><span class="noc__node">MK-CORE</span><span class="noc__node">AP-NORTE</span><span class="noc__node">SPD-01</span>
+                            <span class="noc__node">MK-BORDE</span><span class="noc__node noc__node--alert">AP-SUR</span><span class="noc__node">OLT-02</span><span class="noc__node">PTP-01</span>
+                        </div>
+                        <svg class="noc__spark" viewBox="0 0 200 40" preserveAspectRatio="none"><polyline points="0,30 14,26 28,28 42,18 56,22 70,12 84,20 98,16 112,24 126,10 140,18 154,14 168,22 182,8 200,16"/></svg>
+                        <span class="badge badge--viz">esquema</span>
+                    </div>
+                    <div class="project__body">
+                        <span class="project__idx">03</span>
+                        <h3>Sattlink Manager · NOC</h3>
+                        <p>SaaS de monitoreo para Sattlink y clientes mini-WISP: MikroTik, OLTs, APs y Speedtest en tiempo real, alertas automáticas y portal de autoservicio.</p>
+                        <ul class="tags"><li>Laravel 12</li><li>Reverb</li><li>SNMP</li><li>Redis</li></ul>
+                        <span class="link link--muted"><i class="fas fa-lock"></i> uso interno</span>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt style="--i:1">
+                    <div class="project__media viz viz--backup" aria-hidden="true">
+                        <ul class="bk__devices">
+                            <li><span>MikroTik v6</span><i></i></li>
+                            <li><span>MikroTik v7</span><i></i></li>
+                            <li><span>Ubiquiti</span><i></i></li>
+                            <li><span>Cambium</span><i></i></li>
+                            <li><span>Mimosa</span><i></i></li>
+                        </ul>
+                        <div class="bk__server"><i class="fas fa-server"></i><span>backups</span><b class="bk__count"></b></div>
+                        <span class="badge badge--viz">esquema</span>
+                    </div>
+                    <div class="project__body">
+                        <span class="project__idx">04</span>
+                        <h3>MikroTik Backup Manager</h3>
+                        <p>Respaldos automáticos multivendor (MikroTik v6/v7, Ubiquiti, Cambium, Mimosa) por SSH/SFTP, con colas de trabajo y túneles L2TP/WireGuard.</p>
+                        <ul class="tags"><li>Laravel 12</li><li>Livewire</li><li>SSH · SFTP</li><li>WireGuard</li></ul>
+                        <span class="link link--muted"><i class="fas fa-lock"></i> uso interno</span>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt>
+                    <div class="project__media viz viz--portal" aria-hidden="true">
+                        <div class="phone">
+                            <div class="phone__bar"><i class="fas fa-wifi"></i> wifi · portal</div>
+                            <div class="portal__banner"><span></span><span></span><span></span></div>
+                            <div class="portal__plans"><b></b><b class="is-pick"></b><b></b></div>
+                            <div class="portal__pin"><span>PIN</span><em>• • • •</em></div>
+                            <div class="portal__btn">Conectar</div>
+                        </div>
+                        <span class="badge badge--viz">esquema</span>
+                    </div>
+                    <div class="project__body">
+                        <span class="project__idx">05</span>
+                        <h3>Hotspot La Red Social</h3>
+                        <p>Portal cautivo comercial: compra de planes con Stripe, acceso con voucher/PIN, zonas, campañas publicitarias y monitoreo de tráfico por zona.</p>
+                        <ul class="tags"><li>Laravel 13</li><li>RouterOS API</li><li>Stripe</li><li>L2TP</li></ul>
+                        <a href="https://github.com/lrmaldo/hotspot-la-red-social" target="_blank" rel="noopener" class="link"><i class="fab fa-github"></i> ver repositorio</a>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt style="--i:1">
+                    <div class="project__media viz viz--trivia" aria-hidden="true">
+                        <div class="trivia">
+                            <p class="trivia__q">¿Qué protocolo asigna direcciones IP automáticamente?</p>
+                            <ul class="trivia__opts"><li>DNS</li><li class="is-ok">DHCP</li><li>ARP</li><li>NAT</li></ul>
+                            <div class="trivia__reward"><i class="fas fa-wifi"></i> +30 min de navegación</div>
+                        </div>
+                        <span class="badge badge--viz">esquema</span>
+                    </div>
+                    <div class="project__body">
+                        <span class="project__idx">06</span>
+                        <h3>Hotspot Educativo</h3>
+                        <p>Portal cautivo que pide responder una trivia para navegar: la respuesta correcta da más tiempo y las credenciales se crean en el MikroTik vía API.</p>
+                        <ul class="tags"><li>Laravel</li><li>Livewire</li><li>RouterOS API</li></ul>
+                        <a href="https://github.com/lrmaldo/hotspot-educativo" target="_blank" rel="noopener" class="link"><i class="fab fa-github"></i> ver repositorio</a>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt style="--i:2">
+                    <button class="project__media" data-gallery="ifree" aria-label="Ver capturas de i-Free Hotspot">
+                        <img src="assets/img/ifree-dashboard.webp" width="1600" height="950" loading="lazy" alt="Dashboard de i-Free Hotspot">
+                        <span class="project__scan"></span>
+                        <span class="badge"><i class="fas fa-images"></i> 3 capturas</span>
+                    </button>
+                    <div class="project__body">
+                        <span class="project__idx">07</span>
+                        <h3>i-Free Hotspot</h3>
+                        <p>Portal cautivo y dashboard: sesiones RADIUS, analíticas de conexión y campañas publicitarias.</p>
+                        <ul class="tags"><li>Node.js</li><li>RADIUS</li><li>Analytics</li></ul>
+                        <a href="https://i-free.com.mx" target="_blank" rel="noopener" class="link">i-free.com.mx <i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="project" data-reveal data-tilt>
                     <button class="project__media" data-gallery="diner" aria-label="Ver captura de Diner">
                         <img src="assets/img/diner.webp" width="1600" height="950" loading="lazy" alt="Sistema de préstamos Diner">
                         <span class="project__scan"></span>
                         <span class="badge"><span class="led led--on"></span> Producción</span>
                     </button>
                     <div class="project__body">
-                        <span class="project__idx">03</span>
+                        <span class="project__idx">08</span>
                         <h3>Diner · Sistema financiero</h3>
                         <p>Motor de cálculo para préstamos: amortizaciones, morosidad y reportes de cobranza.</p>
                         <ul class="tags"><li>Laravel</li><li>Livewire</li><li>Fintech</li></ul>
@@ -341,27 +436,12 @@
                 </article>
 
                 <article class="project" data-reveal data-tilt style="--i:1">
-                    <button class="project__media" data-gallery="ifree" aria-label="Ver capturas de i-Free Hotspot">
-                        <img src="assets/img/ifree-dashboard.webp" width="1600" height="950" loading="lazy" alt="Dashboard de i-Free Hotspot">
-                        <span class="project__scan"></span>
-                        <span class="badge"><i class="fas fa-images"></i> 3 capturas</span>
-                    </button>
-                    <div class="project__body">
-                        <span class="project__idx">04</span>
-                        <h3>i-Free Hotspot</h3>
-                        <p>Portal cautivo y dashboard: sesiones RADIUS, analíticas de conexión y campañas publicitarias.</p>
-                        <ul class="tags"><li>Node.js</li><li>RADIUS</li><li>Analytics</li></ul>
-                        <a href="https://i-free.com.mx" target="_blank" rel="noopener" class="link">i-free.com.mx <i class="fas fa-arrow-up-right-from-square"></i></a>
-                    </div>
-                </article>
-
-                <article class="project" data-reveal data-tilt style="--i:2">
                     <button class="project__media" data-gallery="gruas" aria-label="Ver captura de Grúas Frontera">
                         <img src="assets/img/gruas-frontera.webp" width="1600" height="950" loading="lazy" alt="Mapa de unidades en Grúas Frontera">
                         <span class="project__scan"></span>
                     </button>
                     <div class="project__body">
-                        <span class="project__idx">05</span>
+                        <span class="project__idx">09</span>
                         <h3>Grúas Frontera SaaS</h3>
                         <p>ERP logístico para remolque: geolocalización de unidades, inventario de corralón y facturación CFDI 4.0.</p>
                         <ul class="tags"><li>Laravel</li><li>Maps API</li><li>CFDI 4.0</li></ul>
@@ -369,13 +449,13 @@
                     </div>
                 </article>
 
-                <article class="project project--wide" data-reveal data-tilt>
+                <article class="project" data-reveal data-tilt style="--i:2">
                     <button class="project__media" data-gallery="ixxi" aria-label="Ver captura de Ixxi Tecnología">
                         <img src="assets/img/ixxi.webp" width="1600" height="950" loading="lazy" alt="CMS de Ixxi Tecnología">
                         <span class="project__scan"></span>
                     </button>
                     <div class="project__body">
-                        <span class="project__idx">06</span>
+                        <span class="project__idx">10</span>
                         <h3>Ixxi Tecnología</h3>
                         <p>Plataforma de landing pages con dashboard CMS configurable para que cada cliente administre su contenido.</p>
                         <ul class="tags"><li>Livewire</li><li>Tailwind</li><li>CMS</li></ul>
