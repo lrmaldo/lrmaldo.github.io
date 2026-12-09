@@ -44,7 +44,7 @@
         "sameAs": ["https://github.com/lrmaldo", "https://www.linkedin.com/in/lrmaldo/"],
         "alumniOf": {"@type": "CollegeOrUniversity", "name": "Instituto Tecnológico Superior de Valladolid"},
         "worksFor": {"@type": "Organization", "name": "Sattlink", "url": "https://sattlink.com"},
-        "knowsAbout": ["Laravel", "PHP", "React Native", "Node.js", "MikroTik", "GPON", "OLT Huawei", "RADIUS", "CFDI 4.0", "Inteligencia Artificial"]
+        "knowsAbout": ["Laravel", "PHP", "React Native", "Node.js", "MikroTik", "GPON", "OLT Huawei", "MongoDB", "Stripe", "Inteligencia Artificial"]
     }
     </script>
 </head>
@@ -128,8 +128,8 @@
             </div>
             <div class="ticker" aria-hidden="true">
                 <div class="ticker__track">
-                    <span>Laravel</span><span>Livewire</span><span>React Native</span><span>MikroTik RouterOS</span><span>OLT Huawei MA5800</span><span>VSOL</span><span>GPON</span><span>RADIUS</span><span>Node.js</span><span>CFDI 4.0</span><span>Openpay</span><span>Claude Code</span><span>MCP</span><span>Ollama</span>
-                    <span>Laravel</span><span>Livewire</span><span>React Native</span><span>MikroTik RouterOS</span><span>OLT Huawei MA5800</span><span>VSOL</span><span>GPON</span><span>RADIUS</span><span>Node.js</span><span>CFDI 4.0</span><span>Openpay</span><span>Claude Code</span><span>MCP</span><span>Ollama</span>
+                    <span>Laravel</span><span>Livewire</span><span>React Native</span><span>MikroTik RouterOS</span><span>OLT Huawei MA5800</span><span>VSOL</span><span>GPON</span><span>Hotspot</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span><span>Redis</span><span>Claude Code</span><span>MCP</span><span>Ollama</span>
+                    <span>Laravel</span><span>Livewire</span><span>React Native</span><span>MikroTik RouterOS</span><span>OLT Huawei MA5800</span><span>VSOL</span><span>GPON</span><span>Hotspot</span><span>Node.js</span><span>MongoDB</span><span>Stripe</span><span>Redis</span><span>Claude Code</span><span>MCP</span><span>Ollama</span>
                 </div>
             </div>
         </section>
@@ -160,7 +160,7 @@
                         con administración de servidores Linux y redes de telecomunicaciones: MikroTik, OLT Huawei/VSOL, GPON y VLANs.
                     </p>
                     <p data-reveal style="--i:2">
-                        Me enfoco en automatizar procesos e integrar sistemas: pagos con Openpay, facturación CFDI 4.0, bots de Telegram
+                        Me enfoco en automatizar procesos e integrar sistemas: pagos con Stripe, bots de Telegram, APIs de MikroTik
                         y monitoreo en tiempo real. Uso agentes de IA (Claude Code, MCP) y LLMs locales con Ollama en mi flujo de desarrollo
                         y en la automatización de procesos de negocio.
                     </p>
@@ -195,7 +195,7 @@
                     <p class="job__org">Sattlink ISP</p>
                     <ul>
                         <li>Desarrollo del ERP de la empresa: gestiona <strong>+5,000 clientes</strong> con facturación masiva y cortes/reconexiones automáticos vía MikroTik RouterOS API.</li>
-                        <li>App móvil Sattlink (React Native) para saldo, consumo de datos y recargas con pagos Openpay; backend API en Laravel.</li>
+                        <li>App móvil Sattlink (React Native) para saldo, consumo de datos y recargas en línea; backend API en Laravel.</li>
                         <li>Administración de OLT Huawei MA5800 y VSOL (GPON): perfiles de línea y servicio, VLANs, PPPoE y aprovisionamiento de ONTs.</li>
                         <li><strong>Sattlink Manager:</strong> plataforma NOC que monitorea MikroTik, OLTs, APs y Speedtest en tiempo real (SNMP, ping, RouterOS API y WebSockets con Reverb) con alertas y portal para clientes mini-WISP.</li>
                         <li><strong>MikroTik Backup Manager:</strong> respaldos automáticos multivendor por SSH/SFTP sobre túneles L2TP/WireGuard.</li>
@@ -213,9 +213,9 @@
                     <h3>Desarrollador Full Stack & Consultor</h3>
                     <p class="job__org">Clientes independientes</p>
                     <ul>
-                        <li><strong>Grúas Frontera:</strong> ERP logístico con geolocalización de unidades, inventario de corralón, siniestros, caja chica, facturación CFDI 4.0 y notificaciones por Telegram.</li>
+                        <li><strong>Grúas Frontera:</strong> ERP logístico con geolocalización de unidades, inventario de corralón, siniestros, caja chica y notificaciones por Telegram.</li>
                         <li><strong>Diner:</strong> sistema de préstamos con amortizaciones, cálculo de morosidad y reportes de cobranza (en producción).</li>
-                        <li><strong>i-Free Hotspot:</strong> portal cautivo con sesiones RADIUS, analíticas de conexión y campañas publicitarias (Node.js).</li>
+                        <li><strong>i-Free Hotspot:</strong> portal cautivo con control de sesiones, analíticas de conexión y campañas publicitarias (Node.js).</li>
                         <li><strong>Ixxi Tecnología:</strong> generador de landing pages con CMS configurable (Livewire + Tailwind).</li>
                     </ul>
                 </article>
@@ -264,7 +264,7 @@
                         <li class="port"><i class="fas fa-network-wired"></i><span>MikroTik RouterOS API</span></li>
                         <li class="port"><i class="fas fa-server"></i><span>OLT Huawei MA5800 · VSOL</span></li>
                         <li class="port"><i class="fas fa-diagram-project"></i><span>GPON · VLANs · PPPoE</span></li>
-                        <li class="port"><i class="fas fa-wifi"></i><span>RADIUS · Hotspot</span></li>
+                        <li class="port"><i class="fas fa-wifi"></i><span>Hotspot · Portal cautivo</span></li>
                         <li class="port"><i class="fas fa-globe"></i><span>Unbound DNS · Ookla</span></li>
                     </ul>
                 </div>
@@ -272,8 +272,8 @@
                     <div class="unit__label"><span>U3</span>Datos e integraciones</div>
                     <ul class="ports">
                         <li class="port"><i class="fas fa-database"></i><span>MySQL · PostgreSQL</span></li>
-                        <li class="port"><i class="fas fa-credit-card"></i><span>Openpay API</span></li>
-                        <li class="port"><i class="fas fa-file-invoice"></i><span>Facturación CFDI 4.0</span></li>
+                        <li class="port"><i class="fas fa-leaf"></i><span>MongoDB</span></li>
+                        <li class="port"><i class="fab fa-stripe-s"></i><span>Stripe API</span></li>
                         <li class="port"><i class="fas fa-map-location-dot"></i><span>Google Maps API</span></li>
                         <li class="port"><i class="fab fa-telegram"></i><span>Telegram Bots</span></li>
                         <li class="port"><i class="fab fa-google"></i><span>Google Apps Script</span></li>
@@ -287,7 +287,7 @@
                         <li class="port"><i class="fas fa-brain"></i><span>Ollama · LLMs locales</span></li>
                         <li class="port"><i class="fas fa-list-check"></i><span>Queues · Supervisor</span></li>
                         <li class="port"><i class="fab fa-git-alt"></i><span>Git · GitHub</span></li>
-                        <li class="port port--empty" aria-hidden="true"><i class="fas fa-plus"></i><span>próximo enlace</span></li>
+                        <li class="port"><i class="fas fa-tower-broadcast"></i><span>Redis · Reverb</span></li>
                     </ul>
                 </div>
             </div>
@@ -327,7 +327,7 @@
                         <span class="project__idx">02</span>
                         <h3>Sattlink Móvil</h3>
                         <p>App para consulta de saldo, consumo de datos, recargas y paquetes, con pasarela de pagos.</p>
-                        <ul class="tags"><li>React Native</li><li>Openpay</li><li>API Laravel</li></ul>
+                        <ul class="tags"><li>React Native</li><li>Android · iOS</li><li>API Laravel</li></ul>
                     </div>
                 </article>
 
@@ -418,8 +418,8 @@
                     <div class="project__body">
                         <span class="project__idx">07</span>
                         <h3>i-Free Hotspot</h3>
-                        <p>Portal cautivo y dashboard: sesiones RADIUS, analíticas de conexión y campañas publicitarias.</p>
-                        <ul class="tags"><li>Node.js</li><li>RADIUS</li><li>Analytics</li></ul>
+                        <p>Portal cautivo y dashboard: control de sesiones, analíticas de conexión y campañas publicitarias.</p>
+                        <ul class="tags"><li>Node.js</li><li>Hotspot</li><li>Analytics</li></ul>
                         <a href="https://i-free.com.mx" target="_blank" rel="noopener" class="link">i-free.com.mx <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </article>
@@ -447,8 +447,8 @@
                     <div class="project__body">
                         <span class="project__idx">09</span>
                         <h3>Grúas Frontera SaaS</h3>
-                        <p>ERP logístico para remolque: geolocalización de unidades, inventario de corralón y facturación CFDI 4.0.</p>
-                        <ul class="tags"><li>Laravel</li><li>Maps API</li><li>CFDI 4.0</li></ul>
+                        <p>ERP logístico para remolque: geolocalización de unidades, inventario de corralón y control de siniestros.</p>
+                        <ul class="tags"><li>Laravel</li><li>Maps API</li><li>Telegram</li></ul>
                         <a href="https://gruasfrontera.com" target="_blank" rel="noopener" class="link">gruasfrontera.com <i class="fas fa-arrow-up-right-from-square"></i></a>
                     </div>
                 </article>
